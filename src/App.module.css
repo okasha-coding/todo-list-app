@@ -1,0 +1,19 @@
+h1 {
+  font-weight: 900;
+  font-size: 45px;
+  margin: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+}
+
+
+
+.kg-row{
+  margin: 10px 5px;
+}
+.kg-button{
+  min-width: 80px;
+}
